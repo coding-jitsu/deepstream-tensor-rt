@@ -1,0 +1,19 @@
+{
+    "camera":{
+        "username":"{secret::camera_username}",
+        "password":"{secret::camera_password}"
+    },
+    "redis":{
+        "host":"security-elasticache-dev-2d6dno.serverless.afs1.cache.amazonaws.com",
+        "port": 6379,
+        "username": "security-elasticache-user-dev",
+        "useSSL": true,
+        "password":"{secret::redis_password}"
+    },
+    "fps": 5,
+    "numberOfCameraConnections": 1,
+    "useGPU": false,
+    "useDebugLogging": false,
+    "batchProcessorSize": 32,
+    "useSingleStreamProcessors": false
+}

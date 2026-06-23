@@ -1,0 +1,18 @@
+{
+    "camera":{
+        "username":"{secret::camera_username}",
+        "password":"{secret::camera_password}"
+    },
+    "redis":{
+        "host":"localhost",
+        "port": 6379,
+        "useSSL": false,
+        "password": ""
+    },
+    "fps": 5,
+    "numberOfCameraConnections": 10,
+    "useGPU": false,
+    "useDebugLogging": true,
+    "batchProcessorSize": 32,
+    "useSingleStreamProcessors": false
+}

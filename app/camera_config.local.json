@@ -1,0 +1,260 @@
+[
+  {
+    "branch_code": "2096",
+    "ip": "10.66.1.131",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 1,
+        "monb_camera_id": "cf3dced9-7b2e-4a62-b325-23b8eb0094cd"
+      },
+      {
+        "camera_id": 2,
+        "monb_camera_id": "7c89e76f-7c0c-4439-938c-6fbf6afc9b33"
+      },
+      {
+        "camera_id": 3,
+        "monb_camera_id": "d5488c5d-9554-4ea5-bebe-9c575a262158"
+      },
+      {
+        "camera_id": 4,
+        "monb_camera_id": "192a2d79-349e-4456-a837-497a2f9e131a"
+      }
+    ]
+  },
+  {
+    "branch_code": "2358",
+    "ip": "10.66.55.34",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 4,
+        "monb_camera_id": "e45a1198-a63e-4a97-a7fa-dc82f822b0c0"
+      }
+    ]
+  },
+  {
+    "branch_code": "2014",
+    "ip": "10.66.14.162",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 2,
+        "monb_camera_id": "342436d6-cbe4-4541-9d92-67fe059b8b3f"
+      },
+      {
+        "camera_id": 3,
+        "monb_camera_id": "3a76a7a7-c9e9-4e41-bd94-17d46c9a4128"
+      },
+      {
+        "camera_id": 4,
+        "monb_camera_id": "bec1817c-5a0a-4b41-8689-5886a6f873a5"
+      }
+    ]
+  },
+  {
+    "branch_code": "2290",
+    "ip": "10.66.54.195",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 1,
+        "monb_camera_id": "2a9beea8-5909-47c2-87e6-14a1795a5843"
+      },
+      {
+        "camera_id": 2,
+        "monb_camera_id": "45a4f920-a5aa-454c-a465-b726c912d831"
+      },
+      {
+        "camera_id": 3,
+        "monb_camera_id": "b1bcc8d9-dcd0-4770-ae6f-31980f0c10c9"
+      },
+      {
+        "camera_id": 4,
+        "monb_camera_id": "7e4a1b99-3165-4be4-aee6-5ed7dae89842"
+      }
+    ]
+  },
+  {
+    "branch_code": "4070",
+    "ip": "10.66.30.210",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 2,
+        "monb_camera_id": "586b85c9-ca7a-4f1a-9a1d-849cfdd88736"
+      },
+      {
+        "camera_id": 3,
+        "monb_camera_id": "fa10f109-f062-4791-9a19-0223eef44d39"
+      },
+      {
+        "camera_id": 4,
+        "monb_camera_id": "4e7657f2-a490-49be-8a5b-460729e9e0c6"
+      }
+    ]
+  },
+  {
+    "branch_code": "4435",
+    "ip": "10.66.7.34",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 1,
+        "monb_camera_id": "4d38f919-820f-4999-a3f0-ec7bbe522403"
+      },
+      {
+        "camera_id": 2,
+        "monb_camera_id": "17b302df-b82c-43b6-b932-3e2152570604"
+      },
+      {
+        "camera_id": 3,
+        "monb_camera_id": "933ca74e-4ccb-407f-a542-c914ac494d0c"
+      },
+      {
+        "camera_id": 4,
+        "monb_camera_id": "0edd7e91-8a6a-48a8-8f6d-8f7fbbc3e4a3"
+      }
+    ]
+  },
+  {
+    "branch_code": "2123",
+    "ip": "10.66.27.178",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 4,
+        "monb_camera_id": "38d55150-67fd-4f55-933e-8b2c7ab9b766"
+      }
+    ]
+  },
+  {
+    "branch_code": "2015",
+    "ip": "10.66.39.210",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 2,
+        "monb_camera_id": "a35400e4-283b-4fd8-b932-b61876d8b43b"
+      }
+    ]
+  },
+  {
+    "branch_code": "2016",
+    "ip": "10.66.33.162",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 1,
+        "monb_camera_id": "a58e32e1-9a20-4bef-bc1a-f4220ccb22a5"
+      }
+    ]
+  },
+  {
+    "branch_code": "2030",
+    "ip": "10.66.25.34",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 4,
+        "monb_camera_id": "aa2e3bea-f02d-48c9-bc18-e96113575ad7"
+      }
+    ]
+  },
+  {
+    "branch_code": "2038",
+    "ip": "10.66.25.66",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 2,
+        "monb_camera_id": "661f0c55-c359-49ef-9f85-675e5bd782b4"
+      }
+    ]
+  },
+  {
+    "branch_code": "2048",
+    "ip": "10.66.9.66",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 1,
+        "monb_camera_id": "2abdf425-47a2-4990-a219-c117c8e2335b"
+      }
+    ]
+  },
+  {
+    "branch_code": "2053",
+    "ip": "10.66.9.146",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 4,
+        "monb_camera_id": "640e4b71-61e4-4fec-b094-9bd6005c924c"
+      }
+    ]
+  },
+  {
+    "branch_code": "2068",
+    "ip": "10.66.43.66",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 1,
+        "monb_camera_id": "36f87da3-97fd-4642-b62d-05be32b5c120"
+      }
+    ]
+  },
+  {
+    "branch_code": "2070",
+    "ip": "10.66.43.82",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 2,
+        "monb_camera_id": "3b4a8a6e-c2f3-4e9a-8897-b7e5eb8f4aa7"
+      }
+    ]
+  },
+  {
+    "branch_code": "2148",
+    "ip": "10.66.44.99",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 2,
+        "monb_camera_id": "a246d059-5e81-4593-85ae-1e385bf8371a"
+      }
+    ]
+  },
+  {
+    "branch_code": "2416",
+    "ip": "10.66.58.194",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 1,
+        "monb_camera_id": "d8741158-fc89-4971-be6a-5979616c7b17"
+      },
+      {
+        "camera_id": 2,
+        "monb_camera_id": "75d26c32-afc2-46e7-97ea-3454eb0e93a1"
+      }
+    ]
+  },
+  {
+    "branch_code": "4415",
+    "ip": "10.66.50.210",
+    "monb_host": "cbvmpprapw011.capitecbank.fin.sky",
+    "cameras": [
+      {
+        "camera_id": 2,
+        "monb_camera_id": "2556edc8-9ae9-4f95-be6f-499d4e1511f9"
+      },
+      {
+        "camera_id": 3,
+        "monb_camera_id": "43b5c577-a477-4ebd-b325-2e4266d1d4f1"
+      }
+    ]
+  }
+]
